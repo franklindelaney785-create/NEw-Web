@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
+import { motion, useReducedMotion } from 'motion/react';
 import { Pause, Volume2, VolumeX } from 'lucide-react';
 import { SHOW_ASSETS } from '../data/showData';
-import { ResilientImage } from './ResilientImage';
 import {
   VectorAnglerProIcon,
   VectorKnowledgeIcon,
@@ -29,13 +29,13 @@ const HIGHLIGHTS = [
 
 export function AboutShowSection() {
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [isMuted, setIsMuted] = useState(false);
+  const prefersReducedMotion = useReducedMotion();
+  const [isPlaying, setIsPlaying] = useState(!prefersReducedMotion);
+  const [isMuted, setIsMuted] = useState(true);
 
   const togglePlay = () => {
     if (!videoRef.current) return;
     if (videoRef.current.paused) {
-      videoRef.current.muted = isMuted;
       videoRef.current.play().catch(() => {});
       setIsPlaying(true);
     } else {
@@ -46,117 +46,146 @@ export function AboutShowSection() {
 
   const toggleMute = () => {
     if (!videoRef.current) return;
-    const next = !isMuted;
-    videoRef.current.muted = next;
-    setIsMuted(next);
+    const nextMuted = !isMuted;
+    videoRef.current.muted = nextMuted;
+    if (!nextMuted && videoRef.current.paused) {
+      videoRef.current.play().catch(() => {});
+      setIsPlaying(true);
+    }
+    setIsMuted(nextMuted);
   };
 
   return (
-    <section id="about" className="bg-[#F7F8F5] border-b border-[#101820]/10 py-24 lg:py-32">
-      <div className="max-w-[1400px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-center">
-        <div className="lg:col-span-6">
-          <h2 className="font-display font-bold text-3xl sm:text-5xl leading-[1.08] tracking-[-0.025em] text-[#101820]">
-            One Pro. One Comedian. One Boat.
-          </h2>
+    <section
+      id="about"
+      className="bg-[#F7F8F5] border-b border-[#101820]/10 py-20 lg:py-28 overflow-hidden"
+    >
+      <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
+        {/* Top Asymmetric Editorial Spread: Story Left + Candid Boat Video Right */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          {/* Left Editorial Column */}
+          <motion.div
+            initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            className="lg:col-span-7"
+          >
+            <span className="block h-[3px] w-14 bg-[#F3C928] mb-5" aria-hidden="true" />
 
-          <div className="mt-7 space-y-5 text-base sm:text-lg leading-[1.75] text-[#101820]/80">
-            <p>
-              Here&apos;s the idea. Misty Wiseman climbs into the boat with a professional angler and spends the day fishing their water, their way. The pro brings the knowledge. Misty brings the questions everyone at home is thinking, and plenty of jokes along the way.
-            </p>
-            <p>
-              The result is a light-hearted bass fishing show that&apos;s just as fun for weekend anglers as it is for serious tournament fans. You&apos;ll see the techniques, the gear, and the stories behind the pros, and you&apos;ll see the side of them you don&apos;t get on tournament day.
-            </p>
-          </div>
+            <h2 className="font-display font-extrabold text-4xl sm:text-5xl lg:text-[60px] leading-[1.03] tracking-[-0.035em] text-[#101820]">
+              One Pro. One Comedian. One Boat.
+            </h2>
 
-          {/* Frameless solid duotone vector highlights — zero background box or border */}
-          <div className="mt-10 divide-y divide-[#101820]/10 border-t border-b border-[#101820]/10">
-            {HIGHLIGHTS.map((item) => {
-              const Icon = item.icon;
-              return (
-                <div key={item.title} className="py-5 flex items-start gap-4">
-                  <Icon className="w-8 h-8 shrink-0 mt-0.5" />
-                  <div>
-                    <h3 className="font-display font-bold text-base sm:text-lg text-[#101820]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1 text-sm sm:text-base text-[#101820]/75 leading-relaxed">
-                      {item.description}
-                    </p>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
-        <div className="lg:col-span-6 flex justify-center lg:justify-end">
-          <div className="relative w-full max-w-[540px]">
-            <div className="hidden sm:block absolute -left-8 -bottom-8 w-56 aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl z-20 bg-[#101820] ring-4 ring-[#F7F8F5]">
-              <ResilientImage
-                src={SHOW_ASSETS.scenicCast}
-                alt="Angler casting across misty open water"
-                className="w-full h-full object-cover"
-              />
+            <div className="mt-8 space-y-6 text-base sm:text-lg lg:text-[19px] leading-[1.78] text-[#101820]/82 max-w-[56ch]">
+              <p className="text-[#101820] font-medium">
+                Here&apos;s the idea. Misty Wiseman climbs into the boat with a professional angler and spends the day fishing their water, their way. The pro brings the knowledge. Misty brings the questions everyone at home is thinking, and plenty of jokes along the way.
+              </p>
+              <p>
+                The result is a light-hearted bass fishing show that&apos;s just as fun for weekend anglers as it is for serious tournament fans. You&apos;ll see the techniques, the gear, and the stories behind the pros, and you&apos;ll see the side of them you don&apos;t get on tournament day.
+              </p>
             </div>
+          </motion.div>
 
-            <div className="sm:ml-10 rounded-3xl overflow-hidden bg-[#101820] shadow-2xl">
-              <div className="relative aspect-[4/5] bg-[#090D11]">
-                <video
-                  ref={videoRef}
-                  src={SHOW_ASSETS.aboutVideo}
-                  loop
-                  playsInline
-                  preload="metadata"
-                  aria-label="Misty Wiseman and Keith Poche sitting side by side in a bass boat laughing"
-                  onEnded={() => setIsPlaying(false)}
-                  className="w-full h-full object-cover object-top"
-                />
+          {/* Right Candid Boat Chemistry Reel — Clean, Uncluttered, Properly Centered */}
+          <motion.div
+            initial={prefersReducedMotion ? false : { opacity: 0, y: 22 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.65, delay: 0.06, ease: [0.22, 1, 0.36, 1] }}
+            className="lg:col-span-5 flex justify-center lg:justify-end"
+          >
+            <div className="relative w-full max-w-[460px] aspect-[4/4.6] rounded-[28px] overflow-hidden bg-[#090D11] shadow-[0_32px_70px_-18px_rgba(16,24,32,0.28)]">
+              <video
+                ref={videoRef}
+                src={SHOW_ASSETS.aboutVideo}
+                autoPlay={!prefersReducedMotion}
+                loop
+                muted={isMuted}
+                playsInline
+                preload="auto"
+                aria-label="Misty Wiseman and Keith Poche sitting side by side in a bass boat laughing"
+                className="w-full h-full object-cover object-[50%_42%]"
+              />
 
-                {!isPlaying && (
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#090D11]/85 via-[#090D11]/20 to-transparent flex items-center justify-center">
-                    <button
-                      type="button"
-                      onClick={togglePlay}
-                      aria-label="Play boat comedy clip with Keith Poche"
-                      className="inline-flex items-center gap-2.5 bg-[#F3C928] hover:bg-[#ffe055] text-[#090D11] font-bold text-sm px-6 py-3.5 rounded-2xl shadow-xl transition-transform duration-150 hover:scale-105 cursor-pointer"
-                    >
-                      <VectorPlayIcon className="w-4 h-4" />
-                      Watch Boat Chemistry
-                    </button>
-                  </div>
-                )}
+              {/* Subtle bottom cinema gradient for readable glass controls */}
+              <div
+                aria-hidden="true"
+                className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#090D11]/90 via-[#090D11]/45 to-transparent pointer-events-none"
+              />
 
-                <div className="absolute top-4 right-4 flex items-center gap-2">
+              {/* Bottom Liquid Glass Player Strip */}
+              <div className="absolute inset-x-4 bottom-4 rounded-2xl bg-[#090D11]/55 backdrop-blur-xl border border-white/15 px-4 py-3 flex items-center justify-between gap-3">
+                <div className="min-w-0">
+                  <p className="font-display font-bold text-sm text-white truncate">
+                    Misty Wiseman &amp; Keith Poche
+                  </p>
+                  <p className="text-xs text-[#F3C928] truncate mt-0.5">
+                    Side by side in the boat
+                  </p>
+                </div>
+
+                <div className="flex items-center gap-2 shrink-0">
                   <button
                     type="button"
                     onClick={togglePlay}
                     aria-label={isPlaying ? 'Pause boat clip' : 'Play boat clip'}
-                    className="w-10 h-10 rounded-full bg-[#090D11]/65 backdrop-blur-xl text-white hover:text-[#F3C928] flex items-center justify-center transition-colors duration-150 cursor-pointer"
+                    className="w-9 h-9 rounded-full bg-white/12 hover:bg-[#F3C928] text-white hover:text-[#090D11] flex items-center justify-center transition-colors duration-150 cursor-pointer"
                   >
-                    {isPlaying ? <Pause className="w-4 h-4 fill-current" /> : <VectorPlayIcon className="w-4 h-4" />}
+                    {isPlaying ? (
+                      <Pause className="w-4 h-4 fill-current" />
+                    ) : (
+                      <VectorPlayIcon className="w-4 h-4 translate-x-0.5" />
+                    )}
                   </button>
                   <button
                     type="button"
                     onClick={toggleMute}
                     aria-label={isMuted ? 'Unmute boat clip' : 'Mute boat clip'}
-                    className="w-10 h-10 rounded-full bg-[#090D11]/65 backdrop-blur-xl text-white hover:text-[#F3C928] flex items-center justify-center transition-colors duration-150 cursor-pointer"
+                    className="w-9 h-9 rounded-full bg-[#F3C928] hover:bg-[#ffe055] text-[#090D11] flex items-center justify-center transition-colors duration-150 cursor-pointer"
                   >
                     {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
                   </button>
                 </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
 
-                <div className="absolute bottom-4 left-4 right-4 sm:left-48 rounded-2xl bg-[#090D11]/65 backdrop-blur-xl px-4 py-3 text-white">
-                  <p className="font-display font-semibold text-sm">
-                    Misty Wiseman &amp; Keith Poche
-                  </p>
-                  <p className="text-xs text-[#EAF3F6]/80 mt-0.5">
-                    Candid moment in the boat between casts
+        {/* Bottom Architectural 3-Column Highlight Strip — Frameless Custom Vector Icons */}
+        <motion.div
+          initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.6, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+          className="mt-14 lg:mt-16 pt-10 lg:pt-12 border-t border-[#101820]/12 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-0 md:divide-x md:divide-[#101820]/12"
+        >
+          {HIGHLIGHTS.map((item, idx) => {
+            const Icon = item.icon;
+            return (
+              <div
+                key={item.title}
+                className={`group flex items-start gap-4 ${
+                  idx === 0
+                    ? 'md:pr-8 lg:pr-10'
+                    : idx === 1
+                    ? 'md:px-8 lg:px-10'
+                    : 'md:pl-8 lg:pl-10'
+                }`}
+              >
+                <Icon className="w-9 h-9 shrink-0 mt-0.5 transition-transform duration-200 group-hover:scale-105" />
+                <div>
+                  <h3 className="font-display font-bold text-lg sm:text-xl text-[#101820] group-hover:text-[#174C68] transition-colors">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1.5 text-sm sm:text-base text-[#101820]/75 leading-relaxed">
+                    {item.description}
                   </p>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
+            );
+          })}
+        </motion.div>
       </div>
     </section>
   );
