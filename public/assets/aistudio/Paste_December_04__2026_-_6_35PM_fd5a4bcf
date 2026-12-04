@@ -1,0 +1,1506 @@
+# MASTER WEBSITE DESIGN & DEVELOPMENT PROMPT
+# THE PRO AND THE kNOw SHOW
+## Premium International Fishing Entertainment Website
+
+---
+
+# 01. PROJECT OVERVIEW
+
+Create a complete, exceptionally professional, visually immersive website for **The PRO and the kNOw Show**, hosted by Misty Wiseman.
+
+This is a comedy fishing entertainment brand built around professional bass fishing, professional anglers, humor, real fishing knowledge, television-style episodes, and Misty's personality.
+
+This is NOT an online fishing equipment store.
+
+This is NOT a fishing charter booking website.
+
+This is NOT a generic fishing blog.
+
+This is a professional fishing entertainment show website that combines:
+- Professional bass fishing.
+- Comedy and entertainment.
+- Real professional anglers.
+- Fishing knowledge and techniques.
+- Video episodes.
+- Fishing industry articles.
+- Host personality and storytelling.
+- Event hosting and emcee services.
+- Fishing seminars.
+- Public speaking.
+- Social media entertainment.
+
+The website must communicate the personality of the show immediately.
+
+Visitors should understand within the first few seconds that this is a fun, entertaining fishing show featuring professional bass anglers and a comedian.
+
+The overall experience should feel like a professionally funded American outdoor entertainment brand with a modern digital presence.
+
+# 02. MAIN DESIGN OBJECTIVE
+
+Build a premium, distinctive, visually rich website that feels professionally art-directed.
+
+Use the design quality of:
+- High-end Framer websites.
+- Awwwards-level editorial layouts.
+- Premium outdoor lifestyle brands.
+- Professional sports media platforms.
+- Cinematic documentary websites.
+- Modern entertainment and television websites.
+
+Do not create a basic WordPress template appearance.
+
+Do not create a generic fishing website.
+
+Do not use repetitive, predictable website sections.
+
+Every section should have its own visual identity while maintaining one consistent design system.
+
+The website should feel energetic, confident, entertaining, modern, premium, and approachable.
+
+# 03. MOST IMPORTANT CONTENT PRESERVATION RULE
+
+The client has supplied an official Word document named:
+
+"Pro and the Know Show - Home Page Content.docx"
+
+This document is the primary content source.
+
+Treat its content as LOCKED COPY.
+
+You must use the exact original wording supplied by the client.
+
+STRICT REQUIREMENTS:
+
+1. Do not rewrite the client's paragraphs.
+2. Do not summarize any paragraph.
+3. Do not shorten descriptions.
+4. Do not change headings.
+5. Do not change button labels.
+6. Do not remove guest names.
+7. Do not change names or spellings.
+8. Do not replace the client's terminology.
+9. Do not remove SEO keywords.
+10. Do not omit image directions.
+11. Do not invent facts about Misty.
+12. Do not invent professional anglers or guest appearances.
+13. Do not remove any of the ten homepage sections.
+14. Do not remove the copyright information.
+15. Do not silently replace original content with AI-generated copy.
+
+Preserve the exact capitalization, punctuation, apostrophes, wording, and sentence order.
+
+You may add additional content, decorative labels, supporting UI text, and optional website features.
+
+However, additional content must never replace, modify, or interfere with the original client-provided copy.
+
+Keep all original content visible and readable.
+
+# 04. BRAND IDENTITY
+
+Brand name:
+
+The PRO and the kNOw Show
+
+Host:
+
+Misty Wiseman
+
+Brand personality:
+
+- Funny.
+- Confident.
+- Professional.
+- Entertaining.
+- Outdoor-oriented.
+- Friendly.
+- Knowledgeable.
+- Authentic.
+- Energetic.
+- Unpredictable in a fun way.
+
+The website should communicate both sides of the brand:
+
+PRO = Professional fishing knowledge and professional anglers.
+
+kNOw = Knowing the sport, learning from professionals, and discovering the human side of fishing.
+
+Show = Entertainment, comedy, personalities, stories, and episodes.
+
+The design must balance professional fishing credibility with comedy and entertainment.
+
+# 05. LOGO REQUIREMENTS
+
+Use the exact logo provided by the client.
+
+Do not redesign the logo.
+
+Do not replace the logo with text.
+
+Do not alter its proportions.
+
+Do not crop its important elements.
+
+Do not apply unnecessary effects that make it difficult to recognize.
+
+The logo's identity includes:
+- Black outlines.
+- Yellow/golden outer detailing.
+- Blue water and sky.
+- Green natural scenery.
+- White bold typography.
+- Yellow script lettering.
+
+Create a clean logo presentation in the header and footer.
+
+Use an appropriately sized logo that remains recognizable on desktop and mobile.
+
+The header should have a premium transparent treatment when placed over the hero image.
+
+# 06. COLOR SYSTEM
+
+Build a sophisticated color palette inspired by the existing logo.
+
+Primary colors:
+
+Deep Charcoal: #101820
+
+Rich Black: #090D11
+
+Fishing Gold: #F3C928
+
+Lake Blue: #4D9FC1
+
+Deep Water Blue: #174C68
+
+Soft Ice Blue: #EAF3F6
+
+White: #FFFFFF
+
+Warm Off-White: #F7F8F5
+
+Use the following distribution:
+
+White and warm off-white should dominate content sections.
+
+Deep charcoal should be used for selected cinematic sections.
+
+Gold should be used as an accent, not as a background everywhere.
+
+Lake blue should provide visual connection with fishing and water.
+
+Avoid excessive yellow backgrounds.
+
+Avoid full-page black backgrounds.
+
+Avoid making every card dark.
+
+Avoid overly saturated blue sections.
+
+Maintain visual balance between light and dark sections.
+
+# 07. TYPOGRAPHY
+
+Use premium, contemporary typography.
+
+Recommended heading fonts:
+
+- Sora.
+- Manrope.
+- Space Grotesk.
+
+Recommended body fonts:
+
+- Inter.
+- Manrope.
+
+Use bold, expressive headings.
+
+Use comfortable body text sizes.
+
+Use proper line height and paragraph spacing.
+
+Do not use too many font families.
+
+Use strong typographic hierarchy.
+
+Headings can be large and editorial.
+
+Avoid unnecessary uppercase text.
+
+Use the correct capitalization from the client document.
+
+# 08. VISUAL DESIGN LANGUAGE
+
+The website should combine:
+
+- Liquid Glass.
+- Refined Glassmorphism.
+- Cinematic photography.
+- Editorial layouts.
+- Premium image cards.
+- Layered visual compositions.
+- Subtle depth.
+- Modern typography.
+- Soft shadows.
+- Sophisticated borders.
+- High-quality motion.
+- Beautiful spacing.
+
+Liquid Glass must be implemented tastefully.
+
+Use translucent surfaces where they improve the interface.
+
+Examples:
+
+1. Transparent navigation over the hero.
+2. Frosted-glass navigation dropdowns.
+3. Floating video controls.
+4. Small translucent information panels.
+5. Premium glass-style social controls.
+6. Floating CTA surfaces.
+7. Subtle glass overlays on selected image cards.
+
+Do not apply glass effects to every section.
+
+Do not make all cards transparent.
+
+Do not reduce text readability.
+
+Do not use excessive blur.
+
+Do not make the website look like a collection of floating glass boxes.
+
+Use glass only where it contributes to the visual experience.
+
+# 09. ICON SYSTEM
+
+Use professional, recognizable Lucide-style icons.
+
+The following icon categories are suitable:
+
+- Fish.
+- Waves.
+- Trophy.
+- Mic.
+- Play Circle.
+- Video.
+- Camera.
+- Book Open.
+- Newspaper.
+- Calendar Days.
+- Instagram.
+- Youtube.
+- Music or TikTok-compatible social icon.
+- Mail.
+- Phone.
+- Map Pin.
+- Users.
+- Anchor.
+- Quote.
+- Sparkles.
+- Award.
+- Clock.
+- Eye.
+- Heart.
+
+IMPORTANT ICON RESTRICTION:
+
+Do not use arrow icons.
+
+Do not use arrow-shaped decorative symbols.
+
+Do not use right-arrow, left-arrow, up-arrow, down-arrow or curved-arrow icons.
+
+Do not use arrow icons as section decorations.
+
+Do not use arrow icons inside buttons.
+
+Do not use arrow icons as card indicators.
+
+Do not use arrow icons as navigation decorations.
+
+Do not use generic arrow icons as substitutes for meaningful actions.
+
+Use appropriate icons representing the actual purpose of the element.
+
+Buttons should use text and carefully designed visual treatments.
+
+Social icons should use recognizable brand symbols.
+
+All icons must have consistent stroke thickness, size, alignment, and color.
+
+# 10. HEADER AND NAVIGATION
+
+Create a premium floating header.
+
+Header requirements:
+
+- Exact client logo.
+- Clean navigation.
+- Transparent appearance over hero imagery.
+- Refined glass effect.
+- Subtle backdrop blur.
+- Proper desktop alignment.
+- Responsive mobile menu.
+- Smooth sticky-header transition.
+- Excellent contrast.
+- Comfortable spacing.
+
+Recommended navigation:
+
+Home
+
+About the Show
+
+Episodes
+
+The kNOw
+
+Meet Misty
+
+Book Misty
+
+Contact
+
+Use the client-provided footer navigation labels exactly where specified in the footer.
+
+Header navigation should be clear and easy to use.
+
+Avoid oversized navigation.
+
+Avoid unnecessary navigation items.
+
+Avoid arrow icons in dropdowns.
+
+The mobile menu should have a clean, accessible presentation.
+
+# 11. HOMEPAGE SECTION STRUCTURE
+
+The homepage must contain all ten client-provided sections.
+
+Maintain their original order.
+
+SECTION 01: HERO
+
+SECTION 02: WHAT IS THE PRO AND THE KNOW SHOW?
+
+SECTION 03: THE PROS WHO'VE BEEN IN THE BOAT
+
+SECTION 04: MEET MISTY
+
+SECTION 05: BOOK MISTY FOR YOUR EVENT
+
+SECTION 06: LATEST EPISODES
+
+SECTION 07: THE KNOW: ARTICLES FROM THE FISHING WORLD
+
+SECTION 08: KEEP FISHING FUNNY
+
+SECTION 09: FINAL CALL TO ACTION
+
+SECTION 10: FOOTER
+
+Do not remove, combine, or replace any of these sections.
+
+# 12. SECTION 01 - HERO
+
+DESIGN OBJECTIVE:
+
+Create a cinematic, full-width hero experience.
+
+The hero should immediately communicate the show's personality.
+
+Use a wide, high-quality photograph of Misty on a bass fishing boat, holding a large bass and laughing.
+
+The background should include natural water and open sky.
+
+Use bright natural lighting.
+
+If an authentic episode video is available, use a short looping background video.
+
+The video should:
+- Autoplay when permitted.
+- Be muted.
+- Loop.
+- Play inline.
+- Have a fallback poster image.
+- Respect reduced-motion preferences.
+- Avoid blocking the headline.
+
+Apply a sophisticated overlay for readability.
+
+Use a large, editorial headline.
+
+Create an elegant composition with the text and image.
+
+Include subtle glass UI details.
+
+Do not create a small boxed hero surrounded by empty space.
+
+Do not use generic stock fishing illustrations.
+
+DO NOT CHANGE THE FOLLOWING CLIENT COPY.
+
+Small Top Line:
+
+A comedy fishing show hosted by Misty Wiseman
+
+Headline (H1):
+
+Fishing Is Serious. We're Not.
+
+Subheadline:
+
+The PRO and the kNOw Show puts a comedian in the boat with some of the best professional bass anglers in the game. You get the laughs, the big fish, and the real knowledge straight from the pros.
+
+Button 1:
+
+Watch the Show
+
+Button 2:
+
+Book Misty
+
+BUTTON FUNCTIONALITY:
+
+Watch the Show should link to the episodes section or the official YouTube channel.
+
+Book Misty should link to the booking page or booking section.
+
+Do not invent YouTube URLs.
+
+Do not invent booking URLs.
+
+# 13. SECTION 02 - WHAT IS THE PRO AND THE KNOW SHOW?
+
+DESIGN OBJECTIVE:
+
+Create an editorial split-layout section.
+
+Use a strong fishing image showing Misty and a guest professional angler sitting side by side in the boat.
+
+The image should communicate natural conversation, laughter, and chemistry.
+
+Use a refined light background.
+
+Create a large heading with proper typography.
+
+Keep the paragraphs readable.
+
+Add three premium highlight items.
+
+Use appropriate icons representing professionals, knowledge, and entertainment.
+
+Do not use arrow icons.
+
+DO NOT CHANGE THE FOLLOWING CLIENT COPY.
+
+Heading (H2):
+
+One Pro. One Comedian. One Boat.
+
+Paragraph 1:
+
+Here's the idea. Misty Wiseman climbs into the boat with a professional angler and spends the day fishing their water, their way. The pro brings the knowledge. Misty brings the questions everyone at home is thinking, and plenty of jokes along the way.
+
+Paragraph 2:
+
+The result is a light-hearted bass fishing show that's just as fun for weekend anglers as it is for serious tournament fans. You'll see the techniques, the gear, and the stories behind the pros, and you'll see the side of them you don't get on tournament day.
+
+Three Quick Highlights:
+
+Real Pros: top names in bass fishing, in their natural element
+
+Real Knowledge: tips, techniques, and products straight from the people who use them
+
+Real Laughs: because fishing is more fun when you keep it funny
+
+DISPLAY REQUIREMENTS:
+
+Show the three highlights as short icon points.
+
+Each point should have an appropriate icon.
+
+Use consistent alignment.
+
+Keep descriptions readable.
+
+Do not alter any of these sentences.
+
+# 14. SECTION 03 - THE PROS WHO'VE BEEN IN THE BOAT
+
+DESIGN OBJECTIVE:
+
+Create an impressive featured-guest section.
+
+This section should feel like a professional sports media platform.
+
+Use a sophisticated dark or light editorial background.
+
+Display five guest cards.
+
+Each card should contain:
+- Authentic guest photograph.
+- Guest name.
+- Original short description.
+- Consistent image crop.
+- Subtle hover animation.
+- Clean typography.
+
+The cards should have consistent dimensions.
+
+Use real photos taken during their episodes whenever possible.
+
+Ideally, each photo should show the guest with Misty, holding a fish, or smiling on the boat.
+
+Do not use random professional fishing stock images and assign them to named guests.
+
+Do not generate fake portraits of the named guests.
+
+DO NOT CHANGE THE FOLLOWING CLIENT COPY.
+
+Heading (H2):
+
+They Brought the Skills. We Brought the Jokes.
+
+Introduction:
+
+Some of the biggest names in bass fishing have shared a boat, a few secrets, and a whole lot of laughs on the show.
+
+Guest 1:
+
+Shaw Grigsby
+
+A true bass fishing legend and one of the most memorable days on the show
+
+Guest 2:
+
+Jason Christie
+
+Known as one of the most feared men in fishing, and one of the nicest
+
+Guest 3:
+
+Zack Birge
+
+Tournament pro who knows how to put fish in the boat
+
+Guest 4:
+
+Stephanie HP
+
+Veteran, Oklahoma bass angler, and proof that women can do the dang thing
+
+Guest 5:
+
+Cathy Sanders
+
+Trading the bass boat for the Florida shoreline
+
+Button:
+
+See All Episodes
+
+BUTTON FUNCTIONALITY:
+
+Link to the actual episodes page or the verified show episode collection.
+
+Do not invent individual guest biographies.
+
+# 15. SECTION 04 - MEET MISTY
+
+DESIGN OBJECTIVE:
+
+Create a personality-focused introduction.
+
+This section must make Misty feel approachable, confident, memorable, and authentic.
+
+Use a large, genuine portrait of Misty.
+
+The image should ideally show her on her boat or at the dock.
+
+She should have a confident and friendly smile.
+
+Avoid generic stock photography.
+
+Create an editorial composition.
+
+Use a subtle blue or warm off-white background.
+
+The portrait can overlap a background shape or visual panel.
+
+Use refined typography.
+
+DO NOT CHANGE THE FOLLOWING CLIENT COPY.
+
+Small Line Above Heading:
+
+The Big Bass Queen
+
+Heading (H2):
+
+Meet Your Host: Misty Wiseman
+
+Paragraph 1:
+
+Misty Wiseman is a professional bass angler, a comedian, and a traveling gypsy who's proud to call Arkansas home. She's spent years on the water, and somewhere along the way she figured out that the best fishing stories are the ones that make you laugh.
+
+Paragraph 2:
+
+That's what started The PRO and the kNOw Show. Misty wanted to show the fun, human side of the sport while bringing viewers real knowledge from the pros. Today, she takes that same energy off the water and onto the stage as an emcee, seminar host, and public speaker.
+
+Button:
+
+Get to Know Misty
+
+BUTTON FUNCTIONALITY:
+
+Link to the dedicated Meet Misty or About page.
+
+# 16. SECTION 05 - BOOK MISTY FOR YOUR EVENT
+
+DESIGN OBJECTIVE:
+
+Create a premium event-booking section.
+
+This section should communicate that Misty can professionally host events, fishing seminars, and speaking engagements.
+
+The layout should feel professional enough for tournament organizers, event managers, expos, clubs, and corporate event planners.
+
+Use three visually distinct service cards.
+
+Each card must include:
+- Authentic event photograph.
+- Service title.
+- Exact client description.
+- Consistent image treatment.
+- Refined typography.
+- Interactive hover treatment.
+
+CARD 1:
+
+Emcee
+
+Tournament weigh-ins, banquets, award nights, and fishing events. Misty keeps the stage moving, the crowd engaged, and the energy high from start to finish.
+
+Image direction:
+
+Misty holding a microphone on stage at a tournament or event.
+
+CARD 2:
+
+Fishing Seminars
+
+Practical, easy-to-follow seminars packed with real tips from years on the water and time spent with the pros. Great for fishing shows, expos, clubs, and youth programs.
+
+Image direction:
+
+Misty presenting to a seated audience or by a boat display.
+
+CARD 3:
+
+Public Speaking
+
+Funny, honest, and full of heart. Misty shares her story, her lessons from the water, and why keeping things fun matters, both in fishing and in life.
+
+Image direction:
+
+Misty speaking at a podium or to a crowd.
+
+Heading (H2):
+
+Bring the Fun to Your Next Fishing Event
+
+Introduction:
+
+Misty brings the same energy you see on the show to tournaments, fishing expos, banquets, and outdoor events. Whether you need someone to run the stage, teach a room full of anglers, or keep a crowd laughing, she's ready to grab the mic.
+
+Button:
+
+Book Misty
+
+Do not alter any service description.
+
+The three cards must be fully responsive.
+
+# 17. SECTION 06 - LATEST EPISODES
+
+DESIGN OBJECTIVE:
+
+Create a premium video gallery.
+
+This section should feel like a television show's episode library.
+
+Use three latest YouTube episodes.
+
+Embed the videos directly from the official show channel.
+
+Each video should include its original episode title.
+
+Use actual YouTube thumbnails.
+
+If custom thumbnails are necessary, show Misty and the guest professional together.
+
+The professional's name should be clearly visible where appropriate.
+
+Create a visually rich video-card layout.
+
+Use subtle hover effects.
+
+Make the play button visually prominent.
+
+Use an actual play-circle icon, not an arrow icon.
+
+DO NOT CHANGE THE FOLLOWING CLIENT COPY.
+
+Heading (H2):
+
+Fresh Off the Water
+
+Introduction:
+
+Catch the newest episodes of The PRO and the kNOw Show. New pros, new water, and new laughs every time.
+
+Layout:
+
+Three latest YouTube episodes embedded directly from the show's channel, each with its episode title
+
+Button:
+
+Watch on YouTube
+
+FUNCTIONAL REQUIREMENTS:
+
+- Use official YouTube embed URLs.
+- Do not fabricate video IDs.
+- Do not invent episode names.
+- Use the real channel.
+- Provide graceful loading states.
+- Optimize embedded video performance.
+
+# 18. SECTION 07 - THE KNOW: ARTICLES FROM THE FISHING WORLD
+
+DESIGN OBJECTIVE:
+
+Build a premium editorial fishing magazine section.
+
+This section should feel like an outdoor publication rather than a generic blog grid.
+
+Use three article cards.
+
+Each article card should contain:
+- Featured image.
+- Exact article title.
+- Short preview.
+- Read More link.
+
+Use individual images that match the article topics.
+
+Use large editorial photography.
+
+Use sophisticated card spacing.
+
+Create a clean reading experience.
+
+DO NOT CHANGE THE FOLLOWING CLIENT COPY.
+
+Heading (H2):
+
+The kNOw: Stories, Tips, and Pros of the Fishing Industry
+
+Introduction:
+
+Misty's corner of the website for everything happening in fishing. Get to know the pros beyond the show, pick up tips you can use on your next trip, and stay up to date on the gear, products, and people shaping the sport.
+
+Example Article Titles:
+
+What I Learned Fishing with Shaw Grigsby
+
+5 Bass Fishing Tips I Picked Up from the Pros
+
+Women in Bass Fishing: The Anglers You Need to Know
+
+Layout:
+
+Three latest article cards, each with a featured image, title, short preview, and a Read More link
+
+Button:
+
+Read All Articles
+
+IMPORTANT:
+
+These are client-supplied example article titles.
+
+Do not represent example articles as published articles unless actual article content exists.
+
+If the website uses WordPress, connect this section to the posts system.
+
+Use actual published posts when available.
+
+# 19. SECTION 08 - KEEP FISHING FUNNY
+
+DESIGN OBJECTIVE:
+
+Create an engaging social media showcase.
+
+This section should communicate the personality and entertainment side of the brand.
+
+Use an Instagram-style grid containing six to eight recent posts.
+
+The feed should be automatically updated using a suitable Instagram integration.
+
+Use real social content.
+
+Display a combination of:
+- Behind-the-scenes moments.
+- Fishing clips.
+- Funny moments.
+- Show photographs.
+- Short episode clips.
+
+Create attractive image proportions.
+
+Use subtle image interactions.
+
+Do not use fabricated Instagram posts.
+
+DO NOT CHANGE THE FOLLOWING CLIENT COPY.
+
+Heading (H2):
+
+Keep Fishing Funny
+
+Introduction:
+
+The fun doesn't stop when the episode ends. Follow along for behind-the-scenes moments, short clips, and the laughs that didn't make the final cut.
+
+Social Links:
+
+YouTube, Instagram, TikTok
+
+Layout:
+
+A grid of the latest Instagram posts pulled in automatically
+
+IMPORTANT:
+
+If automatic Instagram integration is unavailable, provide a graceful fallback using verified manually selected posts.
+
+Do not show fake dynamic content.
+
+# 20. SECTION 09 - FINAL CALL TO ACTION
+
+DESIGN OBJECTIVE:
+
+Create a powerful cinematic final section.
+
+Use a wide photograph of a fishing boat on the water at sunset or early morning.
+
+The background should feel atmospheric, warm, natural, and premium.
+
+Use a dark overlay for text contrast.
+
+The headline should be prominent.
+
+Use two distinct CTA buttons.
+
+Do not make the section visually overcrowded.
+
+DO NOT CHANGE THE FOLLOWING CLIENT COPY.
+
+Heading (H2):
+
+Got an Event, a Question, or a Fish Story?
+
+Introduction:
+
+Whether you want to book Misty, be a guest on the show, partner with the show, or just say hello, we'd love to hear from you.
+
+Button 1:
+
+Book Misty
+
+Button 2:
+
+Get in Touch
+
+# 21. SECTION 10 - FOOTER
+
+DESIGN OBJECTIVE:
+
+Create a clean, sophisticated footer.
+
+Use a deep charcoal background.
+
+Use the original logo.
+
+Maintain excellent spacing.
+
+Create a clear navigation structure.
+
+Use recognizable social media icons.
+
+Do not use arrow icons.
+
+DO NOT CHANGE THE FOLLOWING CLIENT COPY.
+
+Logo:
+
+The PRO and the kNOw Show logo
+
+Short Line:
+
+A comedy fishing show hosted by Misty Wiseman. Keep fishing funny.
+
+Quick Links:
+
+Home, About the Show, Episodes, The kNOw (Articles), Book Misty, Contact
+
+Social Icons:
+
+YouTube, Instagram, TikTok
+
+Copyright:
+
+© 2026 The PRO and the kNOw Show. All rights reserved.
+
+# 22. ADDITIONAL FEATURES
+
+The following features are supplemental additions.
+
+They must not replace any client-supplied content.
+
+A. SPONSOR / PARTNER STRIP
+
+Create an optional sponsor logo strip if verified sponsor logos are supplied.
+
+Use a clean, restrained layout.
+
+Do not invent sponsor names or logos.
+
+B. NEWSLETTER SIGNUP
+
+An optional newsletter section may be added.
+
+Use a short, friendly heading.
+
+Include an email input and a clear Subscribe button.
+
+Only display this feature if a real newsletter service or working email collection system is connected.
+
+C. CONTACT FORM
+
+Create a professional contact form on the Contact page.
+
+Suggested fields:
+- Name.
+- Email.
+- Subject.
+- Message.
+
+Add clear validation and confirmation messages.
+
+D. FAQ SECTION
+
+An optional FAQ section may be created using verified business information.
+
+Do not invent answers regarding booking fees, availability, travel arrangements, sponsors, or event policies.
+
+Leave unconfirmed details for the client to supply.
+
+E. EPISODE DETAIL PAGES
+
+Allow each episode to have its own page if the content is available.
+
+Potential elements:
+- Video.
+- Episode title.
+- Guest name.
+- Episode description.
+- Related articles.
+- More episodes.
+
+Only use verified episode information.
+
+# 23. ADDITIONAL WEBSITE PAGES
+
+Build a coherent page architecture.
+
+Recommended pages:
+
+1. Home.
+2. About the Show.
+3. Episodes.
+4. The kNOw - Articles.
+5. Meet Misty.
+6. Book Misty.
+7. Contact.
+
+The homepage must retain all ten original sections.
+
+The additional pages should provide deeper content, not duplicate the homepage unnecessarily.
+
+ABOUT THE SHOW:
+
+Explain the show using the supplied content.
+
+EPISODES:
+
+Create an organized episode library using verified videos.
+
+THE kNOw:
+
+Create an article archive with categories if appropriate.
+
+MEET MISTY:
+
+Present the host's original biography and verified photographs.
+
+BOOK MISTY:
+
+Present Emcee, Fishing Seminars, and Public Speaking services.
+
+CONTACT:
+
+Provide a working contact form and verified contact information.
+
+# 24. IMAGE AND MEDIA REQUIREMENTS
+
+Authentic photography is extremely important.
+
+Prioritize images supplied by the client.
+
+Use the client's genuine photographs for Misty and guests.
+
+Never generate an AI portrait and present it as a real photograph of Misty.
+
+Never use a random person's image as a named professional angler.
+
+Use licensed or authorized fishing photography for supporting visual content.
+
+Required image categories:
+
+1. Hero fishing photograph.
+2. Misty with a large bass.
+3. Misty with a guest professional.
+4. Five guest photographs.
+5. Misty portrait.
+6. Emcee event photograph.
+7. Fishing seminar photograph.
+8. Public speaking photograph.
+9. Three YouTube thumbnails.
+10. Three article photographs.
+11. Six to eight Instagram posts.
+12. Final sunset fishing photograph.
+
+Use high-resolution images.
+
+Use consistent image treatment.
+
+Use natural color grading.
+
+Avoid excessive HDR.
+
+Avoid cartoon-style generated visuals.
+
+Avoid watercolor images.
+
+Avoid fake fish or unrealistic fishing scenes.
+
+Do not stretch photographs.
+
+Use object-fit cover where appropriate.
+
+Use appropriate focal points.
+
+# 25. LIQUID GLASS IMPLEMENTATION
+
+Implement modern Liquid Glass aesthetics selectively.
+
+HEADER:
+
+Use a translucent surface, background blur, subtle border, and controlled transparency.
+
+FLOATING CONTROLS:
+
+Use small glass surfaces for selected video controls and utility elements.
+
+IMAGE CARDS:
+
+Use occasional translucent information overlays.
+
+SOCIAL ELEMENTS:
+
+Use refined glass-style social controls where appropriate.
+
+BUTTONS:
+
+Use subtle translucency only when it improves the visual hierarchy.
+
+Do not use excessive blur.
+
+Do not make body text translucent.
+
+Do not compromise accessibility.
+
+Maintain readable contrast.
+
+Use consistent border radii.
+
+Avoid unnecessary glowing effects.
+
+# 26. ANIMATION AND INTERACTIONS
+
+Use refined motion design.
+
+The website should feel alive but not distracting.
+
+Suggested interactions:
+
+- Smooth page entrance.
+- Subtle fade-in on scroll.
+- Gentle image scale on hover.
+- Refined card elevation.
+- Smooth navigation transition.
+- Controlled text reveal.
+- Soft background movement.
+- Video thumbnail hover.
+- Subtle glass transitions.
+- Smooth mobile navigation.
+
+Avoid:
+- Excessive bouncing.
+- Constant floating animations.
+- Unnecessary spinning.
+- Aggressive parallax.
+- Overly long loading animations.
+- Distracting cursor effects.
+- Motion that delays access to content.
+
+Animations must respect reduced-motion settings.
+
+All interactive controls must work.
+
+# 27. BUTTON DESIGN
+
+Create a consistent button system.
+
+Primary button:
+
+Fishing gold background with dark text.
+
+Secondary button:
+
+Transparent or dark surface with an elegant border.
+
+Use proper hover states.
+
+Use subtle transitions.
+
+Maintain sufficient padding.
+
+Use readable typography.
+
+Do not use arrow icons in any button.
+
+Do not add unnecessary icons to every button.
+
+Keep the client's original button text unchanged.
+
+# 28. RESPONSIVE DESIGN
+
+The website must work perfectly on:
+
+- Large desktop.
+- Standard desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+- Small mobile screens.
+
+Desktop:
+
+Use wide layouts, strong image compositions, and spacious typography.
+
+Tablet:
+
+Adapt grids and split layouts.
+
+Mobile:
+
+Use single-column layouts where appropriate.
+
+Ensure the logo remains recognizable.
+
+Ensure the navigation is usable.
+
+Ensure text is never clipped.
+
+Ensure buttons are comfortably tappable.
+
+Ensure videos maintain correct aspect ratios.
+
+Ensure no horizontal overflow exists.
+
+Do not hide original client text on mobile.
+
+Do not remove important imagery on smaller screens.
+
+# 29. WORDPRESS AND ELEMENTOR IMPLEMENTATION
+
+If implementing in WordPress with Elementor:
+
+Build sections with clean containers.
+
+Use reusable components where appropriate.
+
+Keep the layout editable.
+
+Use unique class names for custom CSS.
+
+Do not use global CSS selectors that can damage other pages.
+
+Avoid unnecessary plugins.
+
+Use WordPress posts for the article system.
+
+Use a manageable episode system if needed.
+
+Keep image optimization in mind.
+
+Ensure all links and buttons are functional.
+
+Avoid hardcoded fake content.
+
+If custom HTML, CSS, or JavaScript is needed, use isolated code.
+
+Do not break the existing theme or header.
+
+# 30. PERFORMANCE
+
+The website must be optimized for performance.
+
+Use optimized image formats.
+
+Lazy-load below-the-fold images.
+
+Use responsive image sizes.
+
+Avoid unnecessary third-party scripts.
+
+Load videos efficiently.
+
+Avoid autoplay audio.
+
+Use compressed background videos.
+
+Prevent layout shifts.
+
+Optimize fonts.
+
+Keep animations lightweight.
+
+Maintain a smooth experience on mobile connections.
+
+# 31. SEO REQUIREMENTS
+
+Use the exact SEO information provided by the client.
+
+Do not rewrite the metadata.
+
+Page Title (Meta Title):
+
+The PRO and the kNOw Show | Comedy Fishing Show with Misty Wiseman
+
+Meta Description:
+
+The PRO and the kNOw Show is a comedy fishing show hosted by Misty Wiseman. Fish with top bass pros, learn their secrets, and book Misty as an emcee, seminar host, or speaker.
+
+URL:
+
+/
+
+Primary Keywords:
+
+comedy fishing show
+
+bass fishing show
+
+Misty Wiseman fishing
+
+Secondary Keywords:
+
+professional bass anglers
+
+fishing tips from the pros
+
+fishing seminar speaker
+
+fishing event emcee
+
+female fishing show host
+
+fishing industry articles
+
+SEO IMPLEMENTATION:
+
+Use one H1 on the homepage.
+
+Use logical H2 and H3 hierarchy.
+
+Use descriptive image alt text.
+
+Optimize image filenames.
+
+Use clean URLs.
+
+Implement appropriate internal links.
+
+Use social sharing metadata.
+
+Add appropriate structured data where factually supported.
+
+Do not stuff keywords.
+
+Do not create duplicate metadata.
+
+# 32. ACCESSIBILITY
+
+Ensure readable contrast.
+
+Use semantic HTML.
+
+Use accessible navigation.
+
+Provide meaningful image alt text.
+
+Use keyboard-accessible controls.
+
+Make video controls accessible.
+
+Use visible focus states.
+
+Ensure form labels are clear.
+
+Respect reduced-motion preferences.
+
+Do not rely on color alone to communicate meaning.
+
+# 33. FINAL QUALITY CONTROL
+
+Before considering the website complete, verify the following:
+
+[ ] Original logo is used correctly.
+
+[ ] All ten homepage sections are present.
+
+[ ] Every original client heading is preserved.
+
+[ ] Every original paragraph is preserved.
+
+[ ] Every guest name is preserved.
+
+[ ] Every guest description is preserved.
+
+[ ] All three event service descriptions are preserved.
+
+[ ] All three example article titles are present.
+
+[ ] All original button labels are preserved.
+
+[ ] All social platforms are present.
+
+[ ] Footer content is preserved.
+
+[ ] Copyright is exact.
+
+[ ] SEO title is exact.
+
+[ ] SEO description is exact.
+
+[ ] Primary keywords are present.
+
+[ ] Secondary keywords are present.
+
+[ ] No client paragraph has been shortened.
+
+[ ] No client paragraph has been rewritten.
+
+[ ] No original section is missing.
+
+[ ] No fake guest photos are used.
+
+[ ] No fake YouTube episodes are displayed.
+
+[ ] No fake Instagram feed is displayed.
+
+[ ] All buttons work.
+
+[ ] All navigation links work.
+
+[ ] Mobile layout works.
+
+[ ] No horizontal scrolling exists.
+
+[ ] Liquid Glass is used tastefully.
+
+[ ] No arrow icons are used.
+
+[ ] Typography is consistent.
+
+[ ] Image quality is professional.
+
+[ ] Performance is optimized.
+
+[ ] Accessibility has been checked.
+
+# 34. FINAL DESIGN EXPECTATION
+
+The finished website must look like a premium international fishing entertainment brand.
+
+It should combine the visual quality of a high-end outdoor lifestyle website, the structure of a professional television show website, and the personality of a comedy entertainment brand.
+
+The experience should be visually memorable.
+
+The hero must be impressive.
+
+The guest section must feel professional.
+
+Misty's introduction must feel personal.
+
+The booking section must build trust.
+
+The episode section must encourage visitors to watch.
+
+The article section must encourage exploration.
+
+The social section must communicate the fun personality of the show.
+
+The final CTA must encourage visitors to contact or book Misty.
+
+Use excellent photography, strong composition, carefully controlled Liquid Glass details, beautiful typography, refined motion, and a consistent brand identity.
+
+Do not make the design generic.
+
+Do not make it look like a cheap fishing template.
+
+Do not make it look like an AI-generated website.
+
+Do not sacrifice usability for decoration.
+
+Do not sacrifice the client's original content for design.
+
+**THE MOST IMPORTANT FINAL RULE:**
+
+The client-provided Word document is the source of truth for all original homepage content.
+
+Every original word must remain present.
+
+Additional creative features and design improvements are welcome, but the client's content must remain untouched.
+
+Build a complete, polished, premium, responsive, production-ready website for:
+
+# THE PRO AND THE kNOw SHOW
+
+### Fishing Is Serious. We're Not.

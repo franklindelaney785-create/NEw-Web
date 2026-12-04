@@ -1,0 +1,6 @@
+{
+  "name": "The PRO and the kNOw Show",
+  "description": "The PRO and the kNOw Show is a comedy fishing show hosted by Misty Wiseman. Fish with top bass pros, learn their secrets, and book Misty as an emcee, seminar host, or speaker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
